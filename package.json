@@ -1,0 +1,33 @@
+{
+  "name": "whatsapp-bot-aseli",
+  "version": "1.0.0",
+  "description": "WhatsApp Multi-Function Bot (Aseli_BOT) dibina dengan Node.js, @whiskeysockets/baileys, Google Gemini AI, FFmpeg Sticker & Sound Sticker Maker, serta Mini Game Tebak Kata.",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "node --watch index.js"
+  },
+  "keywords": [
+    "whatsapp-bot",
+    "baileys",
+    "gemini-ai",
+    "sticker-maker",
+    "sound-sticker",
+    "nodejs"
+  ],
+  "author": "BOTzHAZIQ",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "dependencies": {
+    "@google/genai": "^3.6.1",
+    "@hapi/boom": "^10.0.1",
+    "@whiskeysockets/baileys": "^7.0.0",
+    "dotenv": "^18.0.10",
+    "node-webpmux": "^3.2.1",
+    "pino": "^10.4.0",
+    "qrcode-terminal": "^0.12.0"
+  }
+}

@@ -1,0 +1,27 @@
+# Environment variables (contains API keys & sensitive config)
+.env
+.env.local
+.env.*.local
+
+# WhatsApp Baileys session / auth credentials
+auth_info/
+auth_info*/
+session/
+sessions/
+*.session
+baileys_store*.json
+
+# Local runtime database & temporary media files
+database.json
+temp/
+tmp/
+
+# Dependencies
+node_modules/
+
+# Logs & OS files
+logs/
+*.log
+npm-debug.log*
+.DS_Store
+Thumbs.db
